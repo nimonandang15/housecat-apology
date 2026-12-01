@@ -24,6 +24,8 @@ if not (1 <= len(TEXT) <= 200):
     raise SystemExit(f"Expected 1-200 characters, got {len(TEXT)}")
 if TEXT.count(".") != 1 or not TEXT.endswith("."):
     raise SystemExit("Expected exactly one sentence ending in a period")
+if "coffee" not in TEXT or "keyboard" not in TEXT:
+    raise SystemExit("Expected the apology to name the coffee and the keyboard")
 if not TEXT.strip():
     raise SystemExit("Entry must not be only whitespace")
 
